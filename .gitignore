@@ -29,7 +29,7 @@ nbdist/
 *.log
 logs/
 
-# OS-specific temporary files
+# OS-specific temporary files.
 .DS_Store
 .DS_Store?
 ._*
