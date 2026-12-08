@@ -1,4 +1,4 @@
-# Target build directory (Maven)
+# Target build directory (Maven).
 target/
 !.mvn/wrapper/maven-wrapper.jar
 Build/
