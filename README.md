@@ -32,7 +32,7 @@ Thousands of beginners know Java, Spring Boot, React, Python, or JavaScript, yet
 * What mistakes do beginners usually make?
 * How do senior engineers think?
 
-These questions are rarely answered in one place.
+These questions are rarely answered in one place..
 
 **DevVoyage exists to solve that problem.**
 
