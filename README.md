@@ -42,7 +42,7 @@ Our goal is to help developers **think like experienced software engineers.**
 
 ---
 
-# 🎯 Mission
+# 🎯 Mission:
 
 DevVoyage helps developers build software using proven engineering practices.
 
