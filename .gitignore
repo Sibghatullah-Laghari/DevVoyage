@@ -1,9 +1,9 @@
-# Target build directory (Maven).
+# Target build directory (Maven)
 target/
 !.mvn/wrapper/maven-wrapper.jar
 Build/
 
-# IntelliJ IDEA files:-
+# IntelliJ IDEA files:
 .idea/
 *.iml
 *.iws
